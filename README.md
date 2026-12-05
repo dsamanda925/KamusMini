@@ -31,7 +31,7 @@ Masukkan screenshot tampilan awal di sini.
 ![Hasil Pencarian](Screenshot 2026-12-05 222404.png)
 
 ### Kata Tidak Ditemukan
-Masukkan screenshot peringatan di sini.
+![Kata Tidak Ditemukan](Screenshot 2026-12-05 222434.png)
 
 ## Struktur Data
 Aplikasi menggunakan HashMap dengan pasangan key dan value. Key berisi kata Bahasa Inggris, sedangkan value berisi arti dalam Bahasa Indonesia.
