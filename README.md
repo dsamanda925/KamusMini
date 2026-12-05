@@ -1,5 +1,9 @@
 # Kamus Mini Inggris - Indonesia
 
+##Nama Anggota
+1. Chelsy Ilovia Rosali Putri 202510370110052
+2. Amanda Dwi Syahyeti 202510370110054
+
 ## Deskripsi
 Kamus Mini merupakan aplikasi berbasis Java yang digunakan untuk menerjemahkan kosakata Bahasa Inggris ke Bahasa Indonesia. Aplikasi ini menggunakan struktur data HashMap dan memiliki tampilan GUI menggunakan Java Swing.
 
