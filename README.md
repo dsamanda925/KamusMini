@@ -5,7 +5,9 @@
 2. Amanda Dwi Syahyeti 202510370110054
 
 ## Deskripsi
-Kamus Mini merupakan aplikasi berbasis Java yang digunakan untuk menerjemahkan kosakata Bahasa Inggris ke Bahasa Indonesia. Aplikasi ini menggunakan struktur data HashMap dan memiliki tampilan GUI menggunakan Java Swing.
+Kamus Mini adalah aplikasi sederhana yang dibuat menggunakan Java. Aplikasi ini digunakan untuk membantu pengguna mencari arti kata dari Bahasa Inggris ke Bahasa Indonesia.
+
+Aplikasi ini dibuat menggunakan tampilan GUI agar lebih mudah digunakan. Pengguna cukup memasukkan kata yang ingin dicari, kemudian menekan tombol Terjemahkan untuk melihat artinya.
 
 ## Fitur Aplikasi
 1. Menyimpan lebih dari 100 kosakata Bahasa Inggris dan Bahasa Indonesia.
@@ -38,4 +40,6 @@ Kamus Mini merupakan aplikasi berbasis Java yang digunakan untuk menerjemahkan k
 ![Kata Tidak Ditemukan](<Screenshot 2026-12-05 222434.png>)
 
 ## Struktur Data
-Aplikasi menggunakan HashMap dengan pasangan key dan value. Key berisi kata Bahasa Inggris, sedangkan value berisi arti dalam Bahasa Indonesia.
+Pada aplikasi ini digunakan HashMap untuk menyimpan data kosakata. Kata Bahasa Inggris digunakan sebagai key, sedangkan arti Bahasa Indonesia digunakan sebagai value.
+
+Dengan HashMap, pencarian arti kata dapat dilakukan menggunakan kata yang dimasukkan oleh pengguna.
