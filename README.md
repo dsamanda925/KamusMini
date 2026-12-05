@@ -28,7 +28,7 @@ Kamus Mini merupakan aplikasi berbasis Java yang digunakan untuk menerjemahkan k
 Masukkan screenshot tampilan awal di sini.
 
 ### Hasil Pencarian
-[Screenshot 2026-12-05 222404.png]
+![Hasil Pencarian](Screenshot 2026-12-05 222404.png)
 
 ### Kata Tidak Ditemukan
 Masukkan screenshot peringatan di sini.
