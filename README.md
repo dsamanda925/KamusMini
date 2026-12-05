@@ -1,6 +1,6 @@
 # Kamus Mini Inggris - Indonesia
 
-##Nama Anggota
+**Nama Anggota**
 1. Chelsy Ilovia Rosali Putri 202510370110052
 2. Amanda Dwi Syahyeti 202510370110054
 
